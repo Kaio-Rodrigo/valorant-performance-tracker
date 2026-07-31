@@ -1,10 +1,10 @@
-# 🎯 Valorant Performance Tracker
+# Valorant Performance Tracker
 
 Ferramenta em Python desenvolvida para puxar o histórico de partidas competitivas do Valorant através de API, processar estatísticas de desempenho e gerar um painel analítico no terminal, acompanhado de um gráfico dinâmico de evolução de K/D.
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * Python 3
 * Requests (Consumo de API REST)
@@ -15,7 +15,7 @@ Ferramenta em Python desenvolvida para puxar o histórico de partidas competitiv
 
 ---
 
-## ⚙️ Como Usar
+## Como Usar
 
 Siga o passo a passo abaixo para configurar e executar o projeto no seu computador:
 
