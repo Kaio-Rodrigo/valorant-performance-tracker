@@ -9,10 +9,9 @@ load_dotenv()
 
 api_key = os.getenv("VALORANT_API_KEY")
 
-match_numbers = 10
+match_numbers = 10 #Max 10, Min 2
 
 name = "SEU_NOME"
-
 tag = "SUA_TAG"
 
 header_api = {"Authorization": api_key}
